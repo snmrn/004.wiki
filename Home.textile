@@ -44,4 +44,4 @@ h5. 韓文翻訳
 Korean Translation
 
 |\2.Vocaro Wikidot　　　　|
-|"Web":http://vocaro.wikidot.com/heterodoxy|
+|"Web":http://vocaro.wikidot.com|
